@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interaktivt branching scenario · Adgangskode-sikkerhed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="page">
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Adgangskode udfordring</h1>
+        <p class="sub">Vælg din adgangskode og se konsekvenserne</p>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav class="side-actions">
+        <button class="btn btn--ghost" id="load">Hent forløb</button>
+        <button class="btn btn--ghost" id="toggleProgress">Vis min rute</button>
+      </nav>
+
+      <div class="shell">
+        <section class="panel" id="scenarioPanel">
+          <div id="situationCard" role="group" aria-live="polite"></div>
+          <div class="actions-bar">
+            <button class="btn btn--ghost" id="undoInside">Fortryd</button>
+            <button class="btn btn--ghost" id="restartInside">Start forfra</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel panel--right">
+        <div id="progress" class="progress"></div>
+        <div id="endPanel"></div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
